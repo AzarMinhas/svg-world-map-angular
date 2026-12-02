@@ -1,0 +1,12 @@
+.map-container {
+    display: flex;
+    gap: 2rem;
+}
+
+.map-column {
+    flex: 1;
+}
+
+.info-column {
+    flex: 1;
+}
