@@ -7,7 +7,8 @@ An interactive world map built with Angular and an inline SVG. Selecting a count
 - Interactive SVG world map rendered in an Angular component
 - Country lookups through an injectable service using Angular's `HttpClient` against the World Bank API (no API key required)
 - Unit tests for the component and service (Karma/Jasmine)
-- ![World map](screenshots/world-map.png)
+- ![World map](<img width="1920" height="947" alt="world-map" src="https://github.com/user-attachments/assets/be4ee981-a34c-49f5-9172-7695b7346b64" />)
+- 
 
 
 ## Tech Stack
